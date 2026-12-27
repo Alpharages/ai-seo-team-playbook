@@ -1,0 +1,93 @@
+id,url,title,status,claim_records
+G002,https://support.google.com/webmasters/answer/17010961,Performance report (Search results): Common tasks and use cases,Claim checked,1
+G004,https://support.google.com/webmasters/answer/9012289,URL Inspection tool,Claim checked,1
+G010,https://developers.google.com/search/docs/essentials/spam-policies,Spam Policies for Google Web Search,Claim checked,1
+G015,https://developers.google.com/search/docs/fundamentals/creating-helpful-content,"Creating Helpful, Reliable, People-First Content",Claim checked,1
+G016,https://developers.google.com/search/docs/appearance/snippet,How to Write Meta Descriptions,Claim checked,1
+G020,https://developers.google.com/search/docs/crawling-indexing/links-crawlable,SEO Link Best Practices for Google,Claim checked,1
+G035,https://support.google.com/analytics/answer/12931766,[GA4] Landing page report,Claim checked,1
+G036,https://support.google.com/analytics/answer/10737381,Connect Search Console to Google Analytics,Claim checked,1
+G037,https://support.google.com/analytics/answer/12571843,[GA4] Report on key events,Claim checked,1
+G040,https://support.google.com/analytics/answer/7201382,Monitor events in DebugView,Claim checked,1
+G089,https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls,"How to Specify a Canonical with rel=""canonical"" and Other Methods",Claim checked,1
+G094,https://support.google.com/webmasters/answer/7042828,"What are impressions, position, and clicks?",Claim checked,1
+G104,https://docs.perplexity.ai/docs/resources/perplexity-crawlers,Perplexity Crawlers,Claim checked,1
+p2-r6-5,https://support.google.com/webmasters/answer/12917991?hl=en,Table guidelines and reference – Search Console,Claim checked,1
+p3-arch-ecommerce-pagination,https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading,"Pagination, incremental page loading, and their impact on Google Search",Phase 3 direct check,0
+p3-arch-ecommerce-site-structure,https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure,Help Google understand your ecommerce website structure,Phase 3 direct check,0
+p3-content-keyword-planner-help-7337243,https://support.google.com/google-ads/answer/7337243,Use Keyword Planner,Phase 3 direct check,0
+p3-content-trends-help-4365533,https://support.google.com/trends/answer/4365533,FAQ about Google Trends data,Phase 3 direct check,0
+p3-exp-nist-statistical-tests,https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm,7.1.3. What are statistical tests?,Phase 3 direct check,0
+p3-ga4-10917952,https://support.google.com/analytics/answer/10917952,URL builders: Collect campaign data with custom URLs,Phase 3 direct check,0
+p3-ga4-11080067,https://support.google.com/analytics/answer/11080067,Scopes of traffic-source dimensions,Phase 3 direct check,0
+p3-ga4-13965727,https://support.google.com/analytics/answer/13965727,Conversions vs. key events in Google Analytics,Phase 3 direct check,0
+p3-ga4-15258820,https://support.google.com/analytics/answer/15258820,[GA4] Understand (direct) / (none) traffic,Phase 3 direct check,0
+p3-ga4-9267568,https://support.google.com/analytics/answer/9267568,About key events,Phase 3 direct check,0
+p3-ga4-data-api-schema,https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema,API dimensions and metrics,Phase 3 direct check,0
+p3-gsc-17010575,https://support.google.com/webmasters/answer/17010575,Performance report (Search results): Troubleshooting data discrepancies,Phase 3 direct check,0
+p3-gsc-17011259,https://support.google.com/webmasters/answer/17011259,Performance report (Search results): Dimensions and data groupings,Phase 3 direct check,0
+p3-gsc-17011364,https://support.google.com/webmasters/answer/17011364,Performance report (Search results): About the data,Phase 3 direct check,0
+p3-gsc-7576553,https://support.google.com/webmasters/answer/7576553,Performance report (Search results): Overview and basic setup,Phase 3 direct check,0
+p3-intent-how-search-works-ranking-results,https://www.google.com/search/howsearchworks/how-search-works/ranking-results/,Automatically generating and ranking results,Phase 3 direct check,0
+p3-ir-how-search-works-guide,https://developers.google.com/search/docs/fundamentals/how-search-works,In-depth guide to how Google Search works,Phase 3 direct check,0
+p3-ir-openai-help-chatgpt-search-9237897,https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt,Searching the web with ChatGPT | OpenAI Help Center,Phase 3 direct check,0
+p3-offpage-qualify-outbound-links,https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links,Qualify your outbound links to Google,Phase 3 direct check,0
+p3-onpage-google-images,https://developers.google.com/search/docs/appearance/google-images,Google image SEO best practices,Phase 3 direct check,0
+p3-onpage-seo-starter-guide,https://developers.google.com/search/docs/fundamentals/seo-starter-guide,Search Engine Optimization (SEO) Starter Guide,Phase 3 direct check,0
+p3-onpage-title-link,https://developers.google.com/search/docs/appearance/title-link,Influencing your title links in search results,Phase 3 direct check,0
+p3-onpage-wai-alt-decision-tree,https://www.w3.org/WAI/tutorials/images/decision-tree/,An alt Decision Tree,Phase 3 direct check,0
+p3-onpage-wai-decorative-images,https://www.w3.org/WAI/tutorials/images/decorative/,Decorative Images,Phase 3 direct check,0
+p3-onpage-wai-functional-images,https://www.w3.org/WAI/tutorials/images/functional/,Functional Images,Phase 3 direct check,0
+p3-onpage-wai-headings,https://www.w3.org/WAI/tutorials/page-structure/headings/,Headings,Phase 3 direct check,0
+p3-onpage-wai-images-tutorial,https://www.w3.org/WAI/tutorials/images/,Images Tutorial,Phase 3 direct check,0
+p3-tech-ask-recrawl,https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl,Ask Google to recrawl your URLs,Phase 3 direct check,0
+p3-tech-control-what-you-share,https://developers.google.com/search/docs/crawling-indexing/control-what-you-share,Control what you share with Google Search,Phase 3 direct check,0
+p3-tech-crawl-budget,https://developers.google.com/crawling/docs/crawl-budget,Optimize your crawl budget,Phase 3 direct check,0
+p3-tech-http-status-codes,https://developers.google.com/crawling/docs/troubleshooting/http-status-codes,How HTTP status codes affect Google's crawlers,Phase 3 direct check,0
+p3-tech-robots-meta-tag,https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag,"Robots meta tag, data-nosnippet, and X-Robots-Tag specifications",Phase 3 direct check,0
+p3-tech-search-operators,https://developers.google.com/search/docs/monitor-debug/search-operators,Overview of Google search operators,Phase 3 direct check,0
+p3-tech-site-move,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes,How to move a site,Phase 3 direct check,0
+p3-tech-sitemaps-overview,https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview,Learn about sitemaps,Phase 3 direct check,0
+p3-updates-core-updates,https://developers.google.com/search/docs/ranking/core-updates,Google Search's core updates and your website,Phase 3 direct check,0
+p3-updates-manual-actions-report-help-9044175,https://support.google.com/webmasters/answer/9044175,Manual actions report,Phase 3 direct check,0
+p3-updates-status-incident-august-2024-ranking-issue,https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S,Ranking is experiencing an ongoing issue.,Phase 3 direct check,0
+p3-updates-status-incident-november-2026-core-update,https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc,November 2026 core update,Phase 3 direct check,0
+root-scope-fix-7,https://support.google.com/webmasters/answer/16984139,Generative AI performance report (Search),Claim checked,1
+src-0b844948fe0dc1,https://developers.google.com/search/blog/2025/12/weekly-monthly-views-search-console,Introducing weekly and monthly views in Search Console | Google Search Central Blog | Google for Developers,Claim checked,1
+src-0fd279ae5b6dae,https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors,Troubleshoot Google Search Crawling Errors | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-1c701ad0aca0ed,https://developers.google.com/search/blog/2022/12/december-22-link-spam-update,December 2022 link spam update releasing for Google Search | Google Search Central Blog | Google for Developers,Claim checked,1
+src-24bb62ca7b1d69,https://developers.google.com/search/docs/ranking/submit-feedback,Submit Feedback About Ranking Changes in Google Search | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-2a28b52725130a,https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing,Mobile-first Indexing Best Practices | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-2c0ba7d216d6ec,https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops,Debug Google Search Traffic Drops | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-2c9e3ce7b32d02,https://support.seotesting.com/en/article/interpreting-your-test-results-h76zao/,Interpreting your test results,Claim checked,1
+src-44c813bac92172,https://developers.google.com/search/docs/crawling-indexing/url-structure,URL Structure Best Practices for Google Search | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-49149354891ba0,https://www.searchpilot.com/resources/blog/how-to-design-robust-seo-experiments,From Instincts to Impact - How to Design Robust SEO Experiments,Claim checked,1
+src-4b972ae6d280c6,https://support.google.com/analytics/answer/13682863,Google organic search traffic report - Computer - Analytics Help,Claim checked,1
+src-4dbd889cf9f722,https://developers.google.com/search/docs/monitor-debug/trends-start,Get started with Google Trends | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-52f90fadc01d9e,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide,Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-532818f3d5ae96,https://developers.google.com/search/docs/fundamentals/using-gen-ai-content,Google Search's Guidance on Generative AI Content on Your Website | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-589d25f1c3ce72,https://developers.google.com/search/docs/crawling-indexing/robots/intro,Robots.txt Introduction and Guide | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-5a97953f395987,https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality,Attribution and Factuality in Search Generative AI Features | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-6aebb587aaa993,https://developers.google.com/search/blog/2025/11/search-console-branded-filter,Introducing the branded queries filter in Search Console | Google Search Central Blog | Google for Developers,Claim checked,1
+src-75e18ef31b7406,https://developers.google.com/search/docs/crawling-indexing/website-testing,A/B Testing Best Practices for Search | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-7a8e5086744388,https://developers.google.com/search/blog/2021/07/search-traffic-drops,Analyzing Google Search traffic drops | Google Search Central Blog | Google for Developers,Claim checked,1
+src-7ec0a3a6e02ea6,https://support.google.com/webmasters/answer/17011165,Performance report (Search results): Advanced filtering and comparison - Search Console Help,Claim checked,1
+src-810daa754a1b80,https://developers.google.com/search/docs/crawling-indexing/canonicalization,What is URL Canonicalization | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-94fc2fc242e9e5,https://www.searchpilot.com/resources/case-studies/the-best-title-tag-experiment,Can incorporating ‘the best’ into your title tag improve organic traffic?,Claim checked,1
+src-96fd59fa3c422d,https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site,How To Use the Site Search Operator | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-9879c37c60e4c9,https://developers.google.com/search/blog/2026/08/update-site-reputation-policy,Update to the Site Reputation Policy | Google Search Central Blog | Google for Developers,Claim checked,1
+src-9a88ae2e5f5de4,https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading,Fix Lazy-Loaded Website Content | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-9b690db10963f2,https://developers.google.com/search/docs/essentials/technical,Google Search Technical Requirements | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-9c0e6f712b1048,https://developers.google.com/search/blog/2021/09/more-info-about-titles,More information on how Google generates titles for web page results | Google Search Central Blog | Google for Developers,Claim checked,1
+src-9c93369c565d6d,https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap,Build and Submit a Sitemap | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-9fb0d3f162a447,https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps,Manage Your Sitemaps With Sitemap Index Files | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-a67cdb30a8c60c,https://developers.google.com/search/docs/crawling-indexing/301-redirects,Redirects and Google Search | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-adec14fbfdaff6,https://www.searchpilot.com/resources/blog/8-crucial-steps-to-running-seo-experiments-that-drive-organic-growth,8 crucial steps to running SEO experiments that drive organic growth,Claim checked,1
+src-af9b12d731e872,https://www.searchpilot.com/resources/case-studies/seo-split-test-lessons-removing-numbers-from-article-titles,20 reasons you should include numbers in your titles for SEO,Claim checked,1
+src-b3eefc267e5abd,https://developers.google.com/search/docs/crawling-indexing/block-indexing,Block Search Indexing with noindex | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-b40b926f9cc121,https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec,How Google Interprets the robots.txt Specification | Google Crawling Infrastructure | Crawling infrastructure | Google for Developers,Claim checked,1
+src-b7e1a5b92c7eae,https://ipullrank.com/why-google-search-console-google-analytics-data-never-matches,Why Google Search Console & Google Analytics Data Never Matches - iPullRank,Claim checked,1
+src-eab52c39b61b4c,https://developers.google.com/search/docs/monitor-debug/bubble-chart-analysis,How to Create a Search Console Bubble Chart | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-f70266b606b7b7,https://developers.google.com/search/docs/ranking/ranking-systems-guide,A Guide to Google Search Ranking Systems | Google Search Central | Documentation | Google for Developers,Claim checked,1
+src-fae99eee709c0d,https://ahrefs.com/seo/glossary/short-tail-keywords,What are Short-Tail Keywords? How to Find Them?,Claim checked,1
+src-fe3a75e2f32d5d,https://support.google.com/analytics/answer/15612152,About traffic-source dimensions - Analytics Help,Claim checked,1
