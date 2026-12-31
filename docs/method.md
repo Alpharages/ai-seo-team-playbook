@@ -46,7 +46,7 @@ The author of a case froze the answer key before the first run. OpenAI Codex sco
 4. Freeze a prediction. Test old and new instructions on the original case and on new ones, with the version hidden from the scorer.
 5. Keep, narrow or withdraw the correction, and record which.
 
-[The database](../database/README.md) can store such a history so that entries can be added but not changed or removed through normal use.
+[The database](../database/README.md) can store such a history so that entries can be added but not changed or removed through normal use. See [how an operator records a draft and verifies it before reuse](supervised-lessons.md).
 
 ## Who did what
 
