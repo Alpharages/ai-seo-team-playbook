@@ -44,6 +44,16 @@ FROM public.experiment_rules WHERE rule_id = 'gsc-query-rows-are-incomplete';
 
 These columns are the field list that the agent files mention. `experiment_rules` permits a planned test, never a direct change.
 
+## Record a lesson without giving agents write access
+
+Follow the [operator workflow and draft template](../docs/supervised-lessons.md). On a **disposable** `seo_rules` database with the seed loaded and an empty learning record, run this from `database/` in a fresh session:
+
+```sh
+psql -X -d seo_rules -v ON_ERROR_STOP=1 -f check-learning.sql
+```
+
+Expect `learning intake check passed`. The test rolls back its rows, but sequence numbers can advance. It is not a production migration.
+
 ## Good to know
 
 - `status` is `draft` on every stored rule. A rule becomes visible only through an approving entry in `reviews` and a valid date.
